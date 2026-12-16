@@ -1,10 +1,11 @@
 from aiogram import Router
-from aiogram.types import Message
-from aiogram.filters import CommandStart
-
+from aiogram.types import Message, CallbackQuery
+from aiogram.filters import CommandStart, Command
+from keyboard import inl
 from texts import text_start
+
 router = Router()
 
-@router.message(CommandStart())
+@router.message(CommandStart)
 async def cmd_start(message: Message):
-    await message.answer(text_start)
+    await message.answer(text_start, parse_mode='HTML', reply_markup=inl)
