@@ -1,6 +1,6 @@
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 
-inl = InlineKeyboardMarkup(
+start_kb = InlineKeyboardMarkup(
     inline_keyboard=
     [
         [InlineKeyboardButton(text="Зарегистрироваться",callback_data="register",)],
